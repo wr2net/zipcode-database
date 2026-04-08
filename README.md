@@ -25,7 +25,7 @@ A maneira mais simples de executar o projeto é utilizando o **Docker Compose**,
 2.  **Acompanhar os Logs:**
     Para ver o progresso da coleta e sincronização:
     ```bash
-    docker logs -f cep-collector
+    docker logs -f cep-app-1
     ```
 
 3.  **Parar a Execução:**
